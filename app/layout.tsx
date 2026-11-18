@@ -38,6 +38,8 @@ const instrumentSerif = Instrument_Serif({ subsets: ["latin"], weight: "400", st
 const IS_LIVE = process.env.VERCEL_ENV === "production";
 const GA_ID = IS_LIVE ? (process.env.NEXT_PUBLIC_GA_ID || "G-TNW1DPPKP5").replace(/^off$/i, "") : "";
 const PLAUSIBLE_DOMAIN = process.env.NEXT_PUBLIC_PLAUSIBLE_DOMAIN;
+// Ahrefs Web Analytics (cookieless). Same live-site-only rule as GA. Set NEXT_PUBLIC_AHREFS_KEY to "off" to disable.
+const AHREFS_KEY = IS_LIVE ? (process.env.NEXT_PUBLIC_AHREFS_KEY || "pmw0ehfTnCGLL15OKknrUg").replace(/^off$/i, "") : "";
 
 export default function RootLayout({
   children,
@@ -50,6 +52,7 @@ export default function RootLayout({
         {/* Scroll reveals: plain JS, no framework. Marks <html class="js">, then adds "in" to .rv/.sw as they appear. */}
         <script dangerouslySetInnerHTML={{ __html: REVEAL_JS }} />
         <JsonLd data={graph(orgLd(DESCRIPTION), websiteLd())} />
+        {AHREFS_KEY && <script src="https://analytics.ahrefs.com/analytics.js" data-key={AHREFS_KEY} async />}
       </head>
       <body>
         {children}

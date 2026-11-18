@@ -50,7 +50,6 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
           url: abs(path),
           provider: { "@id": ORG_ID },
           areaServed: "Worldwide",
-          availableLanguage: ["English", "Chinese"],
         },
       )} />
       <article className="px-4 pb-16 pt-10 sm:px-6 md:pt-16">
