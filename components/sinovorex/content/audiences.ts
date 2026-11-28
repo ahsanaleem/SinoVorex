@@ -76,7 +76,7 @@ export const AUDIENCES: (Article & { label: string })[] = [
       { q: "Can you put FBA labels on in China?", a: "The factory normally puts them on while packing. We send the factory your labels and check them during the pre-shipment inspection." },
       { q: "Do you work with small first orders?", a: "Yes, where the product allows it. Our [guide to low MOQ sourcing](/guides/sourcing-from-china-small-business) explains how." },
     ],
-    related: ["/services/quality-inspection", "/guides/pre-shipment-inspection-aql", "/guides/shipping-from-china-to-uk", "/guides/shipping-from-china-to-europe", "/guides/sourcing-from-china-small-business"],
+    related: ["/services/quality-inspection", "/guides/pre-shipment-inspection-aql", "/guides/shipping-from-china-to-uk", "/guides/shipping-from-china-to-europe", "/guides/shipping-from-china-to-australia", "/guides/china-sourcing-agent"],
   },
 
   {
@@ -128,7 +128,7 @@ export const AUDIENCES: (Article & { label: string })[] = [
       { q: "Is there a minimum order size to work with you?", a: "We don't have one, but each factory sets its own MOQ. If a quantity is too small to be practical for the product, we'll tell you early." },
       { q: "How much will it cost?", a: "We charge a commission on the order value and confirm it in writing in your quote before we start. Our [cost guide](/guides/china-sourcing-agent-cost) explains how agents usually charge." },
     ],
-    related: ["/guides/sourcing-from-china-small-business", "/guides/china-sourcing-agent-cost", "/services/product-sourcing"],
+    related: ["/guides/sourcing-from-china-small-business", "/guides/china-sourcing-agent", "/guides/china-sourcing-agent-cost", "/services/product-sourcing"],
   },
 
   {

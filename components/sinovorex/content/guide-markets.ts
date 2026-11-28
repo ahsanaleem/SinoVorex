@@ -63,7 +63,7 @@ export const MARKET_GUIDES: Article[] = [
       { q: "Is Yiwu open every day?", a: "Yes, most of the year, roughly 9 am to 5 pm. It closes for about a month around Chinese New Year." },
       { q: "Do I need an agent in Yiwu?", a: "Not strictly, but most buyers use one to translate, track orders from many booths, check goods and arrange consolidation and shipping." },
     ],
-    related: ["/services/samples-consolidation", "/guides/sourcing-from-china-small-business", "/sourcing-for/small-businesses", "/services/china-business-trips"],
+    related: ["/services/samples-consolidation", "/guides/sourcing-from-china-small-business", "/guides/keqiao-textile-market", "/sourcing-for/small-businesses", "/services/china-business-trips"],
     sources: [
       { name: "Chinagoods, official platform of Yiwu China Commodity City", url: "https://www.chinagoods.com/" },
       { name: "ICC Incoterms® rules", url: "https://iccwbo.org/business-solutions/incoterms-rules/" },

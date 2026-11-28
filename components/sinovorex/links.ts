@@ -30,6 +30,7 @@ export const FOOTER_GUIDES: [string, string][] = [
   ["Shipping from China to the USA", "/guides/shipping-from-china-to-usa"],
   ["Shipping from China to the UK", "/guides/shipping-from-china-to-uk"],
   ["Shipping from China to Europe", "/guides/shipping-from-china-to-europe"],
+  ["Shipping from China to Australia", "/guides/shipping-from-china-to-australia"],
 ];
 
 /** Footer link columns (shared by every page). Labels are kept short so they fit on one line. */
@@ -43,6 +44,7 @@ export const FOOTER_COLUMNS: { title: string; links: [string, string][]; more?: 
       ["Order follow-up", "/services/order-follow-up"],
       ["Samples & consolidation", "/services/samples-consolidation"],
       ["Sea, air & rail freight", "/services/shipping-coordination"],
+      ["Amazon seller sourcing", "/sourcing-for/amazon-sellers"],
     ],
     more: ["All services", "/services"],
   },
@@ -64,7 +66,8 @@ export const FOOTER_COLUMNS: { title: string; links: [string, string][]; more?: 
       ["Factory audit checklist", "/guides/factory-audit-checklist"],
       ["Inspection & AQL", "/guides/pre-shipment-inspection-aql"],
       ["Yiwu market guide", "/guides/yiwu-market-guide"],
-      ["Fabric markets", "/guides/guangzhou-fabric-market"],
+      ["Guangzhou fabric market", "/guides/guangzhou-fabric-market"],
+      ["Keqiao textile market", "/guides/keqiao-textile-market"],
     ],
     more: ["All guides", "/guides"],
   },
@@ -79,7 +82,10 @@ export const FOOTER_COLUMNS: { title: string; links: [string, string][]; more?: 
       ["Ghana", "/markets/ghana"],
       ["South Africa", "/markets/south-africa"],
       ["Qatar", "/markets/qatar"],
-      ["USA, UK & Europe", "/guides/shipping-from-china-to-usa"],
+      ["USA", "/guides/shipping-from-china-to-usa"],
+      ["UK", "/guides/shipping-from-china-to-uk"],
+      ["Europe", "/guides/shipping-from-china-to-europe"],
+      ["Australia", "/guides/shipping-from-china-to-australia"],
     ],
     more: ["All markets", "/markets"],
   },
