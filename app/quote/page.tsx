@@ -5,15 +5,15 @@ import { QuoteForm } from "@/components/sinovorex/QuoteForm";
 import { Breadcrumbs } from "@/components/sinovorex/PageParts";
 import { JsonLd, ORG_ID, abs, breadcrumbLd, graph, pageMeta } from "@/lib/seo";
 
-const TITLE = "Request a Quote: Sourcing from China | SinoVorex";
-const DESCRIPTION = "Tell us what you want to source from China: product, quantity, target price and destination. We reply within 24 hours with next steps.";
+const TITLE = "Request a Quote for Sourcing & China Business Services | SinoVorex";
+const DESCRIPTION = "Request help with sourcing, inspections, shipping or business services in China. We reply within 24 hours with next steps.";
 
 export const metadata: Metadata = pageMeta({ title: TITLE, description: DESCRIPTION, path: "/quote" });
 
 const NEXT_STEPS = [
   "We'll read your request and get back to you within 24 hours, usually with a few questions about the details.",
   "We send you a written quote with the work involved, our fee and a rough timeline. Nothing starts until you're happy with it.",
-  "We start looking for suppliers and send you a shortlist with prices, MOQs and lead times.",
+  "Once the scope and fee are agreed, we begin the service you selected and keep you updated on progress.",
 ];
 
 /** Server-rendered quote page: the same form as the modal, reachable by URL and by fetch-only agents. */
@@ -38,7 +38,7 @@ export default function QuotePage() {
               Request a free <span className="font-serif font-normal italic text-flame">quote</span>
             </h1>
             <p className="mt-6 max-w-[480px] text-[18px] leading-relaxed text-ink/75">
-              Tell us what you want to source, inspect or ship. Photos, drawings or an item list all help us give you a more accurate quote.
+              Tell us what you need help with in China, your quantity or project scope, and your deadline. You can add photos, specifications or an item list.
             </p>
           </div>
           <div className="rounded-[32px] bg-white p-5 shadow-[0_40px_120px_-40px_rgba(14,14,22,0.35)] sm:p-10 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-start">

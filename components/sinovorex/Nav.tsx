@@ -3,16 +3,15 @@
 import { useEffect, useState } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { clsx } from "clsx";
-import { NAV_LINKS } from "./data";
+import { SUBPAGE_NAV } from "./links";
 import { BrandLogo, BrandMark } from "./brand";
 import { HeaderWhatsApp } from "./ChatButtons";
-import { getLenis, openQuote, scrollToId } from "./islands";
+import { getLenis, scrollToId } from "./islands";
 
 /* Homepage nav. No animation library: a passive scroll listener and CSS transitions. */
 export function Nav() {
   const [scrolled, setScrolled] = useState(false);
   const [hidden, setHidden] = useState(false);
-  const [active, setActive] = useState<string | null>(null);
   const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
@@ -40,15 +39,6 @@ export function Nav() {
     return () => { window.removeEventListener("scroll", onScroll); cancelAnimationFrame(raf); };
   }, []);
 
-  useEffect(() => {
-    const obs = new IntersectionObserver(
-      (entries) => entries.forEach((e) => { if (e.isIntersecting) setActive(e.target.id); }),
-      { rootMargin: "-45% 0px -50% 0px" },
-    );
-    NAV_LINKS.forEach(({ id }) => { const el = document.getElementById(id); if (el) obs.observe(el); });
-    return () => obs.disconnect();
-  }, []);
-
   // Shared links like /#faq: scroll there once the page has loaded.
   useEffect(() => {
     const id = decodeURIComponent(location.hash.slice(1));
@@ -70,6 +60,13 @@ export function Nav() {
     const lenis = getLenis();
     if (menuOpen) { lenis?.stop(); document.documentElement.style.overflow = "hidden"; }
     else { lenis?.start(); document.documentElement.style.overflow = ""; }
+    const onKey = (event: KeyboardEvent) => { if (event.key === "Escape") setMenuOpen(false); };
+    window.addEventListener("keydown", onKey);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      document.documentElement.style.overflow = "";
+      lenis?.start();
+    };
   }, [menuOpen]);
 
   const go = (id: string) => { const wasOpen = menuOpen; setMenuOpen(false); setTimeout(() => scrollToId(id), wasOpen ? 350 : 0); };
@@ -105,15 +102,14 @@ export function Nav() {
           </a>
 
           <ul className="hidden items-center gap-0.5 xl:flex">
-            {NAV_LINKS.map(({ label, id }) => (
-              <li key={id}>
+            {SUBPAGE_NAV.map(([label, href]) => (
+              <li key={href}>
                 <a
-                  href={`/#${id}`}
-                  onClick={onLink(id)}
-                  aria-current={active === id ? "true" : undefined}
+                  href={href}
+                  onClick={() => setMenuOpen(false)}
                   className={clsx(
                     "block rounded-full px-3.5 py-2 text-[14px] font-medium transition-colors duration-300 hover:bg-ink/[0.06] hover:text-ink",
-                    active === id ? "bg-ink/[0.06] text-ink" : "text-ink/70",
+                    "text-ink/70",
                   )}
                 >
                   {label}
@@ -124,16 +120,15 @@ export function Nav() {
 
           <div className="flex items-center gap-2">
             <HeaderWhatsApp />
-            <button
-              type="button"
-              onClick={openQuote}
+            <a
+              href="/quote"
               className="group hidden items-center gap-2 rounded-full bg-ink py-2.5 pl-5 pr-2.5 text-[14px] font-medium text-white transition-shadow duration-500 hover:shadow-[0_10px_30px_-8px_rgba(255,107,43,0.6)] sm:inline-flex"
             >
               Get a Quote
               <span className="grid h-7 w-7 place-items-center rounded-full bg-flame transition-transform duration-500 ease-apple group-hover:rotate-45">
                 <ArrowUpRight size={15} />
               </span>
-            </button>
+            </a>
             <button
               type="button"
               onClick={() => setMenuOpen((o) => !o)}
@@ -155,16 +150,16 @@ export function Nav() {
         {...(menuOpen ? {} : { inert: "" as unknown as boolean })} /* React 18 only renders inert as a string */
         aria-hidden={!menuOpen}
         className={clsx(
-          "fixed inset-0 z-[140] flex flex-col justify-between bg-ink px-6 pb-10 pt-28 text-white transition-[clip-path,visibility] duration-700 [transition-timing-function:cubic-bezier(0.76,0,0.24,1)] xl:hidden",
+          "fixed inset-0 z-[140] flex flex-col gap-8 overflow-y-auto bg-ink px-6 pb-10 pt-28 text-white transition-[clip-path,visibility] duration-700 [transition-timing-function:cubic-bezier(0.76,0,0.24,1)] xl:hidden",
           menuOpen ? "visible [clip-path:circle(150%_at_calc(100%-40px)_40px)]" : "invisible [clip-path:circle(0%_at_calc(100%-40px)_40px)]",
         )}
       >
         <ul className="space-y-2">
-          {NAV_LINKS.map(({ label, id }, i) => (
-            <li key={id} className="overflow-hidden">
+          {SUBPAGE_NAV.map(([label, href], i) => (
+            <li key={href} className="overflow-hidden">
               <a
-                href={`/#${id}`}
-                onClick={onLink(id)}
+                href={href}
+                onClick={() => setMenuOpen(false)}
                 style={{ transitionDelay: menuOpen ? `${0.15 + i * 0.07}s` : "0s" }}
                 className={clsx(
                   "flex w-full items-baseline gap-4 py-1 text-left font-display text-[40px] font-medium leading-tight tracking-[-0.03em] transition-transform duration-500 ease-apple",
@@ -179,9 +174,9 @@ export function Nav() {
         </ul>
         <BrandMark dark className="pointer-events-none absolute -bottom-16 -right-16 w-72 opacity-[0.07]" />
         <div className={clsx("relative space-y-6 transition-opacity duration-500", menuOpen ? "opacity-100 delay-500" : "opacity-0")}>
-          <button type="button" onClick={() => { setMenuOpen(false); openQuote(); }} className="w-full rounded-full bg-flame py-4 text-base font-medium">
+          <a href="/quote" className="block text-center w-full rounded-full bg-flame py-4 text-base font-medium">
             Request a Quote
-          </button>
+          </a>
           <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-white/70">Sourcing & export from China</p>
         </div>
       </div>

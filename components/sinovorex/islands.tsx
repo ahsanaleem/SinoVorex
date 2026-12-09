@@ -26,7 +26,7 @@ export function scrollToId(id: string) {
 
 /** A pill button that opens the quote modal. */
 export function QuotePill({ children, icon, variant = "dark", className }: { children: ReactNode; icon: ReactNode; variant?: "dark" | "light" | "flame" | "ghost"; className?: string }) {
-  return <button type="button" onClick={openQuote} className={`${pillCls(variant)} ${className ?? ""}`}><PillInner icon={icon} variant={variant}>{children}</PillInner></button>;
+  return <a href="/quote" className={`${pillCls(variant)} ${className ?? ""}`}><PillInner icon={icon} variant={variant}>{children}</PillInner></a>;
 }
 
 /** A pill button that scrolls to a section on the page. */
@@ -40,7 +40,7 @@ export function ScrollPill({ to, children, icon, variant = "ghost" }: { to: stri
 
 /** Any element that opens the quote modal. */
 export function QuoteTrigger({ children, className }: { children: ReactNode; className?: string }) {
-  return <button type="button" onClick={openQuote} className={className}>{children}</button>;
+  return <a href="/quote" className={className}>{children}</a>;
 }
 
 /** Scrolls back to the top of the page. */

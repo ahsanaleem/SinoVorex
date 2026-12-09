@@ -30,7 +30,7 @@ export function Hero() {
             <span className="inline-flex items-center gap-1.5 rounded-full bg-ink px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.15em] text-white">
               <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-flame" /> SinoVorex
             </span>
-            The force behind global trade
+            Based in Suzhou, China
           </div>
 
           {/* Plain text with a transform-only CSS entrance: crawlable with normal spaces, painted on the first frame. */}
@@ -48,6 +48,9 @@ export function Hero() {
             <QuotePill icon={<ArrowUpRight size={18} />}>Get a Quote</QuotePill>
             <ScrollPill to="how-it-works" icon={<ArrowDown size={18} />}>How it works</ScrollPill>
           </div>
+
+          <p className="mt-5 text-[14px] text-ink/75">Reply within 24 hours ? Fees agreed in writing</p>
+          <a href="/about" className="mt-3 inline-block text-[14px] font-medium text-flame underline underline-offset-4">Meet the company and check our registration</a>
 
           <div className="sv-fade mt-12 hidden flex-wrap items-center gap-x-6 gap-y-3 font-mono text-[11px] uppercase tracking-[0.2em] text-ink/70 sm:flex" style={d(0.3)}>
             {["Sourcing", "Quality inspection", "Shipping"].map((t, i) => (

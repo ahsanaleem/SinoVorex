@@ -45,11 +45,11 @@ export const TEAM: { name: string; role: string; bio: string; photo?: string; li
 
 /** Date each standalone page's content last changed (ISO). Used for sitemap lastmod and visible "Updated" dates. */
 export const PAGE_UPDATED = {
-  home: "2026-10-25",
+  home: "2026-12-09",
   services: "2026-10-25",
   guides: "2026-10-25",
   about: "2026-10-20",
-  quote: "2026-10-23",
+  quote: "2026-12-09",
   sourcingFor: "2026-10-23",
   markets: "2026-11-06",
   tools: "2026-10-25",
@@ -170,7 +170,7 @@ export const FAQ = [
   { q: "How do payments work?", a: "Payment terms are agreed per order and confirmed in writing. Factories usually ask for a deposit before production and the balance before shipment. We recommend paying the balance only after the inspection report." },
   { q: "How long does an order take?", a: "A first order usually takes two to four months from first contact to delivery. That's about one to two weeks to find suppliers, one to three weeks for samples, three to six weeks of production, then shipping, which takes about 3 to 10 days by air or 15 to 45 days by sea. Your quote includes a timeline for your product." },
   { q: "Who pays for shipping?", a: "It depends on the Incoterm you choose. With FOB you pay for the freight from China. With CIF and DDP it's included in the price. We'll help you compare the options." },
-  { q: "What happens if goods are faulty?", a: "Our pre-shipment inspection is designed to catch problems before goods leave the factory, when the factory can still fix them. If an issue is found, we share photos and agree fixes with the factory before shipment." },
+  { q: "What happens if goods are faulty?", a: "Our pre-shipment inspection is designed to catch problems before goods leave the factory, when the factory can still fix them. If an issue is found, we share photos and agree fixes with the factory before shipment. For a problem discovered after delivery, contact us with your order details, photos and the affected quantities. The written agreement for your order sets out the responsibilities and available remedies." },
   { q: "Which countries do you ship to?", a: "We ship worldwide with partner forwarders, including to the USA, the UK, the EU, the Middle East, Australia and Southeast Asia. Tell us your destination port or address and we'll confirm the options and costs." },
 ];
 

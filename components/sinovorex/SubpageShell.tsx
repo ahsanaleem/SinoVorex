@@ -11,7 +11,7 @@ import { SUBPAGE_NAV } from "./links";
 import { BrandLogo } from "./brand";
 import { SiteFooter } from "./SiteFooter";
 import { HeaderWhatsApp } from "./ChatButtons";
-import { QuoteModalHost, openQuote } from "./islands";
+import { QuoteModalHost } from "./islands";
 
 // Animated widgets (framer-motion) load after the page, keeping subpages light.
 const FloatingChat = dynamic(() => import("./FloatingChat").then((m) => m.FloatingChat), { ssr: false });
@@ -20,6 +20,9 @@ const FloatingChat = dynamic(() => import("./FloatingChat").then((m) => m.Floati
 export function SubpageShell({ children, quoteCta = true }: { children: ReactNode; quoteCta?: boolean }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const pathname = usePathname();
+  const service = ALL_SERVICES.find((item) => pathname === `/services/${item.slug}`);
+  const quoteHref = service ? `/quote?service=${service.slug}` : "/quote";
+  const quoteHeading = service ? `Discuss your ${service.title.toLowerCase()} needs` : "Tell us about your project";
 
   useEffect(() => setMenuOpen(false), [pathname]);
   useEffect(() => {
@@ -58,10 +61,10 @@ export function SubpageShell({ children, quoteCta = true }: { children: ReactNod
 
           <div className="flex items-center gap-2">
             <HeaderWhatsApp />
-            <button onClick={openQuote} className="group hidden items-center gap-2 rounded-full bg-ink py-2.5 pl-5 pr-2.5 text-[14px] font-medium text-white sm:inline-flex">
+            <a href={quoteHref} className="group hidden items-center gap-2 rounded-full bg-ink py-2.5 pl-5 pr-2.5 text-[14px] font-medium text-white sm:inline-flex">
               Get a Quote
               <span className="grid h-7 w-7 place-items-center rounded-full bg-flame transition-transform duration-500 group-hover:rotate-45"><ArrowUpRight size={15} /></span>
-            </button>
+            </a>
             <button
               onClick={() => setMenuOpen((o) => !o)}
               aria-expanded={menuOpen}
@@ -88,19 +91,19 @@ export function SubpageShell({ children, quoteCta = true }: { children: ReactNod
         <ul className="mt-3 grid gap-1 sm:grid-cols-2">
           {ALL_SERVICES.map((s) => <li key={s.slug}><Link href={`/services/${s.slug}`} className="block py-1.5 text-[17px] text-white/80 hover:text-white">{s.title}</Link></li>)}
         </ul>
-        <Link href="/quote" className="mt-10 block w-full rounded-full bg-flame py-4 text-center text-base font-medium">Request a Quote</Link>
+        <Link href={quoteHref} className="mt-10 block w-full rounded-full bg-flame py-4 text-center text-base font-medium">Request a Quote</Link>
       </nav>
 
-      <main>{children}</main>
+      <main id="main-content" tabIndex={-1}>{children}</main>
 
       {quoteCta && (
         <section className="px-4 pb-20 sm:px-6">
           <div className="mx-auto flex max-w-[1280px] flex-col items-start justify-between gap-6 rounded-[32px] bg-gradient-to-br from-[#FF7A3D] via-flame to-flame-deep p-8 text-white md:flex-row md:items-center md:p-12">
             <div>
-              <h2 className="font-display text-[clamp(28px,4vw,44px)] font-medium leading-tight tracking-[-0.04em]">Tell us what you want to source</h2>
+              <h2 className="font-display text-[clamp(28px,4vw,44px)] font-medium leading-tight tracking-[-0.04em]">{quoteHeading}</h2>
               <p className="mt-2 text-[16px] text-white/85">We reply within 24 hours with next steps.</p>
             </div>
-            <button onClick={openQuote} className="rounded-full bg-white px-7 py-4 text-[15px] font-medium text-ink transition-transform hover:scale-[1.03]">Request a Quote</button>
+            <a href={quoteHref} className="rounded-full bg-white px-7 py-4 text-[15px] font-medium text-ink transition-transform hover:scale-[1.03]">Request a Quote</a>
           </div>
         </section>
       )}

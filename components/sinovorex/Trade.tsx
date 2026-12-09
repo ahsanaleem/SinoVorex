@@ -203,6 +203,7 @@ export function FeesAndFaq() {
           </h2>
           <Reveal delay={0.1}>
             <p className="mt-6 text-[17px] leading-relaxed text-ink/75">{FEES.summary}</p>
+            <p className="mt-4 text-[15px] leading-relaxed text-ink/75">Send your product, quantity and destination for a written breakdown of the commission and any separately charged inspections, samples and freight. Review the total and payment terms before proceeding.</p>
             {(FEES.commissionRange || FEES.inspectionRate) && (
               <dl className="mt-5 grid gap-3 sm:grid-cols-2">
                 {FEES.commissionRange && <div className="rounded-2xl bg-flame/[0.08] p-4"><dt className="font-mono text-[11px] uppercase tracking-[0.2em] text-ink/70">Commission</dt><dd className="mt-1 text-[18px] font-medium text-ink">{FEES.commissionRange}</dd></div>}

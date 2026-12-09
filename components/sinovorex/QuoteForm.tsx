@@ -65,7 +65,12 @@ export function QuoteForm({ onClose, showHeader = true }: { onClose?: () => void
 
   const addFiles = (list: FileList | null) => {
     if (!list) return;
-    const next = [...files, ...Array.from(list)].slice(0, MAX_FILES);
+    if (files.length + list.length > MAX_FILES) {
+      setError(`Choose up to ${MAX_FILES} files. No additional files were added.`);
+      if (fileInput.current) fileInput.current.value = "";
+      return;
+    }
+    const next = [...files, ...Array.from(list)];
     const total = next.reduce((n, f) => n + f.size, 0);
     if (total > MAX_TOTAL_BYTES) { setError(`Attachments can be up to ${fmtSize(MAX_TOTAL_BYTES)} in total.`); return; }
     setError("");
@@ -109,7 +114,7 @@ export function QuoteForm({ onClose, showHeader = true }: { onClose?: () => void
               <h2 className="mt-3 pr-12 font-display text-[clamp(28px,5vw,40px)] font-medium leading-[1] tracking-[-0.04em] text-ink">
                 Request a free <span className="font-serif font-normal italic text-flame">quote</span>
               </h2>
-              <p className="mt-3 text-[14px] text-ink/70">Takes 30 seconds. Just tell us what you need and we&apos;ll handle the rest.</p>
+              <p className="mt-3 text-[14px] text-ink/70">Start with your request, name and email. We reply within 24 hours with next steps.</p>
             </>
           )}
 
@@ -122,7 +127,7 @@ export function QuoteForm({ onClose, showHeader = true }: { onClose?: () => void
 
             <input type="hidden" name="consent" value="yes" />
 
-            <Field label="What do you need?" name="product" required value={form.product} onChange={set("product")} hint="e.g. 2,000 LED lamps" />
+            <Field label="What do you need?" name="product" required value={form.product} onChange={set("product")} hint="product or service" />
             <div className="grid gap-3 sm:grid-cols-2">
               <Field label="Your name" name="name" required autoComplete="name" value={form.name} onChange={set("name")} />
               <Field label="Email" name="email" type="email" required autoComplete="email" inputMode="email" value={form.email} onChange={set("email")} />

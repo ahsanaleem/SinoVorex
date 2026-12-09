@@ -55,6 +55,7 @@ export default function RootLayout({
         {AHREFS_KEY && <script src="https://analytics.ahrefs.com/analytics.js" data-key={AHREFS_KEY} async />}
       </head>
       <body>
+        <a href="#main-content" className="skip-link">Skip to content</a>
         {children}
         {PLAUSIBLE_DOMAIN && (
           <>

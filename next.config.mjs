@@ -7,11 +7,11 @@ const preview = isLive ? "" : " https://vercel.live";
 // 'unsafe-inline' is needed for Next.js inline bootstrap scripts and the JSON-LD blocks.
 const csp = [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""} https://plausible.io https://www.googletagmanager.com${preview}`,
+  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""} https://plausible.io https://analytics.ahrefs.com https://www.googletagmanager.com${preview}`,
   "style-src 'self' 'unsafe-inline'",
   `img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com${isLive ? "" : " https://vercel.com https://vercel.live"}`,
   `font-src 'self' data:${preview}`,
-  `connect-src 'self' https://plausible.io https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com${isLive ? "" : " https://vercel.live wss://ws-us3.pusher.com"}`,
+  `connect-src 'self' https://analytics.ahrefs.com https://plausible.io https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com${isLive ? "" : " https://vercel.live wss://ws-us3.pusher.com"}`,
   "media-src 'self'",
   `frame-src 'self'${preview}`,
   "frame-ancestors 'self'",

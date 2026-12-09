@@ -15,6 +15,7 @@ export const SUBPAGE_NAV: [string, string][] = [
   ["Services", "/services"],
   ["Guides", "/guides"],
   ["Free tools", "/tools"],
+  ["Markets", "/markets"],
   ["About", "/about"],
   ["FAQ", "/#faq"],
 ];

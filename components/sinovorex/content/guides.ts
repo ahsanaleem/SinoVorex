@@ -113,7 +113,7 @@ const CORE_GUIDES: Article[] = [
     related: ["/guides/china-sourcing-agent", "/services/product-sourcing", "/guides/freight-forwarder-vs-sourcing-agent", "/guides/sourcing-from-china-small-business"],
     sources: [
       { name: "ICC Incoterms® rules", url: "https://iccwbo.org/business-solutions/incoterms-rules/" },
-      { name: "ISO 2859-1: Sampling procedures for inspection by attributes", url: "https://www.iso.org/standard/1141.html" },
+      { name: "ISO 2859-1: Sampling procedures for inspection by attributes", url: "https://www.iso.org/standard/85464.html" },
     ],
   },
 
@@ -282,7 +282,7 @@ const CORE_GUIDES: Article[] = [
     sources: [
       { name: "National Enterprise Credit Information Publicity System (China)", url: "https://www.gsxt.gov.cn/" },
       { name: "State Administration for Market Regulation (China)", url: "https://www.samr.gov.cn/" },
-      { name: "ISO 2859-1: Sampling procedures for inspection by attributes", url: "https://www.iso.org/standard/1141.html" },
+      { name: "ISO 2859-1: Sampling procedures for inspection by attributes", url: "https://www.iso.org/standard/85464.html" },
     ],
   },
 
@@ -366,7 +366,7 @@ const CORE_GUIDES: Article[] = [
     ],
     related: ["/services/quality-inspection", "/services/order-follow-up", "/guides/factory-audit-checklist", "/sourcing-for/amazon-sellers"],
     sources: [
-      { name: "ISO 2859-1: Sampling procedures for inspection by attributes", url: "https://www.iso.org/standard/1141.html" },
+      { name: "ISO 2859-1: Sampling procedures for inspection by attributes", url: "https://www.iso.org/standard/85464.html" },
     ],
   },
 
