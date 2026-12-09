@@ -14,7 +14,7 @@ import { BackToTop, QuoteTrigger } from "./islands";
 export function SiteFooter({ quoteModal = false, className = "", children }: {
   quoteModal?: boolean; className?: string; children?: ReactNode;
 }) {
-  const quoteCls = "group inline-flex items-center gap-2 rounded-full bg-flame px-5 py-3 text-[15px] font-medium text-white transition-transform hover:scale-[1.03]";
+  const quoteCls = "group inline-flex items-center gap-2 rounded-full bg-flame px-5 py-3 text-[15px] font-medium text-ink transition-transform hover:scale-[1.03]";
 
   return (
     <footer data-theme="dark" className={`relative overflow-hidden bg-ink px-4 pt-16 text-white sm:px-6 md:pt-20 ${className}`}>
@@ -22,7 +22,7 @@ export function SiteFooter({ quoteModal = false, className = "", children }: {
         <div className="grid gap-12 border-b border-white/10 pb-14 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,2.6fr)] lg:gap-14">
           {/* Brand and contact */}
           <div>
-            <BrandLogo dark className="h-14 w-auto md:h-16" />
+            <BrandLogo dark loading="lazy" className="h-14 w-auto md:h-16" />
             <p className="mt-5 max-w-[340px] text-[15px] leading-relaxed text-white/65">
               Sourcing, factory checks, quality inspection and shipping from China, for buyers worldwide.
             </p>
