@@ -25,7 +25,7 @@ export default function PrivacyPage() {
       <ul>
         <li>Details you enter in the quote form: name, company, email, phone or WhatsApp number, product, quantity, target price, destination and any message.</li>
         <li>Files you attach, such as product photos, drawings or specifications.</li>
-        <li>Messages you send us by email, WhatsApp or WeChat.</li>
+        <li>Messages you send through website chat, email, WhatsApp or WeChat, and contact details you choose to provide.</li>
         <li>If website analytics is enabled: basic usage data such as pages visited, device type and approximate location, collected with cookies.</li>
       </ul>
 
@@ -37,6 +37,10 @@ export default function PrivacyPage() {
         <li>To understand how the website is used and improve it (analytics, if enabled).</li>
       </ul>
       <p>We rely on your consent (given when you submit the form) and on steps needed before entering into a contract with you. We do not sell your personal information or use it for unrelated marketing.</p>
+
+      <h2>Website chat and automatic replies</h2>
+      <p>Website chat uses an essential session cookie to reconnect this browser to its conversation for up to 30 days. Messages are stored for our team to respond through a private inbox. Automatic greetings and answers use predefined rules. Type &ldquo;human&rdquo; to request a team member and pause automatic replies for your conversation.</p>
+      <p>WhatsApp messages are processed through Meta&apos;s WhatsApp Business Platform when connected. Website and WhatsApp conversations are stored in our Supabase database. Opening WhatsApp starts a separate conversation in that service.</p>
 
       <h2>Who we share it with</h2>
       <p>

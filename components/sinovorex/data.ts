@@ -53,7 +53,7 @@ export const PAGE_UPDATED = {
   sourcingFor: "2026-10-23",
   markets: "2026-11-06",
   tools: "2026-10-25",
-  privacy: "2026-10-16",
+  privacy: "2026-12-09",
   terms: "2026-10-16",
 };
 
