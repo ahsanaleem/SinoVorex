@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, Check, Lightbulb, MessageCircle, Plus } from "lucide-react";
 import type { Block, QA } from "./content/types";
@@ -90,6 +91,12 @@ function BlockView({ b }: { b: Block }) {
       </figure>
     );
   }
+  if ("img" in b) return (
+    <figure className="mt-6 first:mt-0">
+      <Image src={b.img.src} alt={b.img.alt} width={b.img.width} height={b.img.height} sizes="(min-width: 1024px) 720px, 100vw" className="h-auto w-full rounded-2xl bg-paper" />
+      {b.img.caption && <figcaption className="mt-3 text-[13px] leading-relaxed text-ink/60">{b.img.caption}</figcaption>}
+    </figure>
+  );
   if ("note" in b) return (
     <aside className="mt-6 flex gap-4 rounded-2xl bg-flame/[0.07] p-5 text-[16px] first:mt-0">
       <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-flame text-white"><Lightbulb size={17} /></span>

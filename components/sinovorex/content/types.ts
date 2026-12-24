@@ -6,7 +6,8 @@ export type Block =
   | { ul: string[] }
   | { ol: string[] }
   | { table: { caption?: string; head: string[]; rows: string[][] } }
-  | { note: string; label?: string };
+  | { note: string; label?: string }
+  | { img: { src: string; alt: string; width: number; height: number; caption?: string } }; // a photo from /public
 
 export type QA = { q: string; a: string };
 

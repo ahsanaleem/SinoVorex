@@ -88,7 +88,7 @@ export const BUSINESS_GUIDES: Article[] = [
       { q: "Can I buy small quantities at the Canton Fair?", a: "Some exhibitors take small trial orders, but most are looking for regular export orders. Ask about MOQs at the booth, and look for suppliers who offer a lower MOQ for a first order." },
       { q: "Do I need an interpreter?", a: "Many exhibitors speak some English, but detailed questions about materials, prices and production are much easier with someone who speaks Chinese." },
     ],
-    related: ["/services/china-business-trips", "/services/china-visa-help", "/guides/yiwu-market-guide", "/guides/keqiao-textile-market", "/guides/factory-audit-checklist"],
+    related: ["/services/china-business-trips", "/services/china-visa-help", "/guides/yiwu-market-guide", "/guides/huaqiangbei-electronics-market", "/guides/keqiao-textile-market", "/guides/factory-audit-checklist"],
     sources: [
       { name: "China Import and Export Fair (Canton Fair), official site", url: "https://www.cantonfair.org.cn/en-US" },
       { name: "Canton Fair buyer registration", url: "https://buyer.cantonfair.org.cn/" },

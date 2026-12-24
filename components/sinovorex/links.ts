@@ -69,6 +69,7 @@ export const FOOTER_COLUMNS: { title: string; links: [string, string][]; more?: 
       ["Yiwu market guide", "/guides/yiwu-market-guide"],
       ["Guangzhou fabric market", "/guides/guangzhou-fabric-market"],
       ["Keqiao textile market", "/guides/keqiao-textile-market"],
+      ["Shenzhen electronics market", "/guides/huaqiangbei-electronics-market"],
     ],
     more: ["All guides", "/guides"],
   },

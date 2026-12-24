@@ -63,7 +63,7 @@ export const MARKET_GUIDES: Article[] = [
       { q: "Is Yiwu open every day?", a: "Yes, most of the year, roughly 9 am to 5 pm. It closes for about a month around Chinese New Year." },
       { q: "Do I need an agent in Yiwu?", a: "Not strictly, but most buyers use one to translate, track orders from many booths, check goods and arrange consolidation and shipping." },
     ],
-    related: ["/services/samples-consolidation", "/guides/sourcing-from-china-small-business", "/guides/keqiao-textile-market", "/sourcing-for/small-businesses", "/services/china-business-trips"],
+    related: ["/services/samples-consolidation", "/guides/sourcing-from-china-small-business", "/guides/huaqiangbei-electronics-market", "/guides/keqiao-textile-market", "/sourcing-for/small-businesses", "/services/china-business-trips"],
     sources: [
       { name: "Chinagoods, official platform of Yiwu China Commodity City", url: "https://www.chinagoods.com/" },
       { name: "ICC Incoterms® rules", url: "https://iccwbo.org/business-solutions/incoterms-rules/" },
@@ -186,6 +186,84 @@ export const MARKET_GUIDES: Article[] = [
     related: ["/guides/guangzhou-fabric-market", "/sourcing-for/hotels-restaurants", "/services/product-sourcing", "/guides/factory-audit-checklist"],
     sources: [
       { name: "China Shaoxing Keqiao International Textile Expo, official site", url: "https://www.ctcte.com/" },
+    ],
+  },
+
+  {
+    slug: "huaqiangbei-electronics-market",
+    title: "Huaqiangbei Electronics Market Guide: Shenzhen for Buyers",
+    h1: "Huaqiangbei electronics market guide (Shenzhen)",
+    description: "A buyer's guide to Huaqiangbei in Shenzhen: what each market sells, getting there by metro, opening hours, and how to buy samples and bulk safely.",
+    summary: "Huaqiangbei, in Shenzhen's Futian District, is the world's best-known electronics market: dozens of multi-storey buildings along Huaqiang North Road selling components, gadgets, phone accessories, smart toys, lighting and much more. It's the fastest place in China to see what's new, compare products and buy samples. For bulk orders, use it to find the product, then buy from a verified factory with an inspection before shipping.",
+    takeaways: [
+      "Huaqiangbei is in Futian District, Shenzhen, centred on Huaqiang North Road.",
+      "Take Metro Line 1 to Huaqiang Road, or Lines 2 and 7 to Huaqiangbei station.",
+      "Most markets open from about 9:30 to 18:00. Weekday mornings are quietest.",
+      "Great for samples and spotting products; buy bulk from a verified factory, not a stall.",
+    ],
+    published: "2026-12-24",
+    updated: "2026-12-24",
+    body: [
+      { img: { src: "/images/guides/huaqiangbei/huaqiangbei-hq-mart.webp", width: 1500, height: 1092, alt: "Entrance to Huaqiang Electronic World (HQ-mart) on Huaqiang North Road, Shenzhen", caption: "Huaqiang Electronic World, one of the main market buildings. Photo: SinoVorex." } },
+
+      { h2: "What Huaqiangbei is good for" },
+      { p: "Huaqiangbei is where Shenzhen's electronics supply chain meets buyers face to face. In one day you can see thousands of products, compare versions side by side, test them in your hand and buy samples on the spot." },
+      { p: "It suits importers, Amazon and online sellers, retailers and hardware start-ups looking for new products, samples and small first orders. It is less suited to large production orders: most stalls are traders, so for bulk we trace the product back to the factory that makes it." },
+
+      { h2: "What we found on our visit" },
+      { p: "On our latest visit, these categories stood out for overseas buyers:" },
+      { ul: [
+        "**Smart toys and kids' tech:** robot dogs and cats, RC cars, drones, and kids' instant-print cameras.",
+        "**EV chargers:** portable and wall-mounted home chargers, plus larger fast-charging units.",
+        "**Lighting:** LED lamps, night lights, ring lights for creators, torches and solar lights.",
+        "**Small gadgets:** earbuds, smart trackers, power banks, speakers, mini fans and vacuums.",
+        "**Components:** connectors, terminal blocks, switches and cables, sold by the piece or by the reel.",
+      ] },
+      { img: { src: "/images/guides/huaqiangbei/huaqiangbei-robot-toys.webp", width: 1420, height: 893, alt: "Shelves of robot dog and robot cat toys at a Huaqiangbei stall", caption: "Robot pet toys, one of the busiest categories in the toy halls." } },
+      { img: { src: "/images/guides/huaqiangbei/huaqiangbei-ev-chargers.webp", width: 1170, height: 1295, alt: "Wall-mounted EV home chargers on display in Huaqiangbei", caption: "Wall-mounted EV chargers. Check certification for your country before ordering." } },
+      { img: { src: "/images/guides/huaqiangbei/huaqiangbei-kids-camera.webp", width: 1000, height: 1045, alt: "Purple unicorn kids' instant-print camera held in a hand", caption: "A kids' instant-print camera, printing on thermal paper." } },
+      { img: { src: "/images/guides/huaqiangbei/huaqiangbei-lighting-stall.webp", width: 1280, height: 1600, alt: "Lighting stall in Huaqiangbei with LED lamps, ring lights and night lights", caption: "A lighting stall: desk lamps, ring lights, night lights and LED panels." } },
+      { img: { src: "/images/guides/huaqiangbei/huaqiangbei-connectors.webp", width: 1500, height: 931, alt: "Display board of green pluggable terminal block connectors", caption: "Terminal block connectors on a supplier's display board." } },
+
+      { h2: "The main market buildings" },
+      { ul: [
+        "**SEG Electronics Market (SEG Plaza):** the original market, opened in 1988. Components on the lower floors; computers, peripherals and gadgets above.",
+        "**Huaqiang Electronic World (HQ-mart):** several buildings with components, LEDs, repair parts and consumer electronics.",
+        "**Yuanwang Digital Mall:** phones, tablets, accessories and smart devices.",
+      ] },
+      { p: "Each building is organised by floor, so plan which floors to visit based on what you're looking for." },
+
+      { h2: "Getting to Huaqiangbei" },
+      { ul: [
+        "Metro Line 1 to Huaqiang Road station, closest to SEG Plaza.",
+        "Metro Lines 2 and 7 to Huaqiangbei station, in the middle of the district.",
+      ] },
+      { p: "Markets open from around 9 to 10 am and close around 6 pm. Go on a weekday morning, before the crowds. Huaqiangbei is easy to combine with a factory visit in Shenzhen or Dongguan, or with the Canton Fair in Guangzhou. See our [business trips page](/services/china-business-trips)." },
+      { img: { src: "/images/guides/huaqiangbei/huaqiangbei-ai-robots.webp", width: 1600, height: 901, alt: "Humanoid robots playing guitar and drums on the Huaqiangbei AI Runway stage", caption: "Robot musicians on the Huaqiangbei AI Runway stage, a sign of where the market is heading." } },
+
+      { h2: "Buying tips for Huaqiangbei" },
+      { ul: [
+        "Bring photos or specifications of what you want, and ask for the model number of anything you like.",
+        "Prices are negotiable. Ask for prices at different quantities, not just one unit.",
+        "Buy samples and test them in your real use, not only at the stall.",
+        "Avoid branded goods unless the seller can prove they are an authorised distributor.",
+        "For batteries, chargers, toys and wireless products, ask for test reports for your country (for example CE, UKCA, FCC or SASO) before you order.",
+        "For bulk, find the factory behind the product, agree the specification in writing, and inspect the goods before the final payment.",
+      ] },
+      { note: "Chinese New Year falls on 6 February 2027. Most factories and many stalls close for one to three weeks around it, so place orders well before mid-January.", label: "Plan around Chinese New Year" },
+      { p: "We can visit Huaqiangbei for you, buy and send samples, find the factory behind a product, and [inspect the goods](/services/quality-inspection) before they ship. Start with our [product sourcing service](/services/product-sourcing), or [request a quote](/quote)." },
+    ],
+    faqs: [
+      { q: "Can I buy wholesale at Huaqiangbei?", a: "Yes. Many stalls sell in cartons and give lower prices for larger quantities. For large or repeat orders, it's usually better to buy from the factory that supplies the stall, with an inspection before shipping." },
+      { q: "Is Huaqiangbei good for Amazon sellers?", a: "It's a good place to spot trending gadgets and buy samples. Before ordering stock, check certification for your marketplace and make sure the product isn't a copy of a protected design." },
+      { q: "Which metro station is closest to Huaqiangbei?", a: "Huaqiang Road (Line 1) for SEG Plaza, or Huaqiangbei (Lines 2 and 7) for the middle of the district." },
+    ],
+    related: ["/guides/yiwu-market-guide", "/services/product-sourcing", "/services/quality-inspection", "/services/china-business-trips"],
+    sources: [
+      { name: "Shenzhen Government Online: Huaqiangbei", url: "https://www.sz.gov.cn/en_szgov/news/latest/content/post_12950959.html" },
+      { name: "Shenzhen Development and Reform Commission: Huaqiangbei guide", url: "https://drc.sz.gov.cn/ywb/szfj/gw/content/post_3259761.html" },
+      { name: "Travel China Guide: Huaqiangbei Electronics Market (locations, metro, hours)", url: "https://www.travelchinaguide.com/cityguides/guangdong/shenzhen/huaqiangbei-electronics-market.htm" },
+      { name: "Global Sources: Guide to Huaqiangbei Electronics Market", url: "https://www.globalsources.com/knowledge/huaqiangbei-electronics-market/" },
     ],
   },
 ];

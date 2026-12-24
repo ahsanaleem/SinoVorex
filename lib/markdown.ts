@@ -18,6 +18,7 @@ export function blocksToMarkdown(blocks: Block[], faqs: QA[] = []) {
       const { head, rows, caption } = b.table;
       out.push([`| ${head.map(cell).join(" | ")} |`, `| ${head.map(() => "---").join(" | ")} |`, ...rows.map((r) => `| ${r.map(cell).join(" | ")} |`)].join("\n") + (caption ? `\n\n${inline(caption)}` : ""));
     } else if ("note" in b) out.push(`> ${b.label ? `${b.label}: ` : ""}${inline(b.note)}`);
+    else if ("img" in b) out.push(`![${b.img.alt}](${SITE_URL}${b.img.src})${b.img.caption ? `\n\n${inline(b.img.caption)}` : ""}`);
   }
   if (faqs.length) out.push("## Common questions", ...faqs.map((f) => `### ${f.q}\n\n${inline(f.a)}`));
   return out.join("\n\n");

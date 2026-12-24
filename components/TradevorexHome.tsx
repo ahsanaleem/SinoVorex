@@ -3,6 +3,7 @@ import { Hero } from "./sinovorex/Hero";
 import { HowItWorks, Services } from "./sinovorex/Services";
 import { FeesAndFaq, Products, QualityControl, Shipping } from "./sinovorex/Trade";
 import { About } from "./sinovorex/About";
+import { FieldVisit } from "./sinovorex/FieldVisit";
 import { GlobalReach } from "./sinovorex/GlobalReach";
 import { CTA, Footer } from "./sinovorex/Closing";
 import { IdleFloatingChat, LenisInit, QuoteModalHost } from "./sinovorex/islands";
@@ -27,6 +28,7 @@ export default function TradevorexHome() {
         <QualityControl />
         <Shipping />
         <About />
+        <FieldVisit />
         <GlobalReach />
         <FeesAndFaq />
         <CTA />
