@@ -218,22 +218,34 @@ export const MARKETS: (Article & { label: string; country: string })[] = [
     slug: "nigeria",
     label: "Nigeria",
     country: "Nigeria",
-    title: "Import from China to Nigeria: SONCAP, Sourcing & Shipping",
-    h1: "Importing from China to Nigeria",
-    description: "Importing from China to Nigeria: finding factories, inspection, SONCAP certificates, Form M, shipping to Lagos ports and what to check before you pay.",
-    summary: "We help Nigerian importers and traders buy from Chinese factories and ship to Lagos. Sea freight usually takes about 30 to 45 days. Before goods ship, the importer opens a Form M through their bank, and regulated products need a SONCAP product certificate, followed by a SONCAP certificate for each shipment.",
+    title: "How to Import Goods from China to Nigeria: Shipping to Lagos",
+    h1: "How to import goods from China to Nigeria",
+    description: "Importing goods from China to Nigeria: finding factories, Form M, SONCAP, PAAR, shipping to Lagos ports, customs clearance and paying suppliers safely.",
+    summary: "To import goods from China to Nigeria, you open a Form M through your bank, get a SONCAP certificate for regulated products, ship to a Lagos port and clear the goods with a PAAR and a licensed customs agent. Sea freight to Lagos usually takes about 30 to 45 days. We help Nigerian importers find and check factories, inspect the goods and arrange the shipping.",
     takeaways: [
       "Sea freight from China to Lagos usually takes about 30 to 45 days.",
       "Open a Form M through your bank before the goods ship.",
       "Regulated products need a SONCAP product certificate, then a SONCAP certificate for each shipment.",
-      "Food, drugs and cosmetics also need NAFDAC registration.",
+      "From 4 January 2027, the bill of lading must be sent electronically before you can apply for a PAAR.",
     ],
     published: "2026-10-25",
-    updated: "2026-10-25",
+    updated: "2026-12-26",
     body: [
       { h2: "Who we work with in Nigeria" },
-      { p: "Nigeria is one of China's largest trading partners in Africa. Our Nigerian clients include traders supplying markets in Lagos, Onitsha and Kano, retailers, distributors, and businesses buying machinery and building materials." },
-      { p: "The biggest risks Nigerian buyers tell us about are suppliers who take a deposit and disappear, goods that don't match the samples, and shipments held because the paperwork is wrong. Checking the supplier, inspecting the goods and getting the certificates right deals with all three." },
+      { p: "China is one of Nigeria's biggest sources of imports. Our Nigerian clients include importers supplying markets in Lagos, Onitsha, Aba and Kano, retailers, distributors, and businesses buying machinery and building materials." },
+      { p: "The biggest risks Nigerian buyers tell us about are suppliers who take a deposit and disappear, goods that don't match the samples, and shipments held because the paperwork is wrong. Checking the supplier, inspecting the goods and getting the documents right deals with all three." },
+
+      { h2: "How to import from China to Nigeria, step by step" },
+      { ol: [
+        "Find a supplier and get a pro forma invoice with the product, quantity, price and Incoterm.",
+        "Check the supplier before paying anything: business licence, factory and the name on the bank account.",
+        "For regulated products, get a SONCAP product certificate through a SON-accredited certification body.",
+        "Open a Form M through an authorised bank, and wait for it to be approved.",
+        "Pay the deposit, follow production, and inspect the goods before you pay the balance.",
+        "Ship the goods and make sure the shipping line sends the bill of lading electronically.",
+        "Apply for the PAAR (Pre-Arrival Assessment Report) on the Nigeria Customs B'Odogwu system.",
+        "Your licensed customs agent pays the duty and levies and clears the goods at the port.",
+      ] },
 
       { h2: "Shipping from China to Nigeria" },
       { table: { caption: "Typical times from major Chinese ports. Port congestion in Lagos can add time.", head: ["Route", "Typical transit"], rows: [
@@ -241,9 +253,10 @@ export const MARKETS: (Article & { label: string; country: string })[] = [
         ["Sea freight to Onne / Port Harcourt", "About 35 to 50 days"],
         ["Air freight to Lagos or Abuja", "About 5 to 10 days"],
       ] } },
+      { p: "Shipping costs depend on the container size, the season and the route, and rates change often, so get quotes that include every charge to your warehouse. Small orders from several suppliers can share one container through [consolidation](/services/samples-consolidation), and our [CBM calculator](/tools/cbm-calculator) shows whether you need a 20-foot or 40-foot container." },
 
       { h2: "Form M" },
-      { p: "Before goods ship, the importer must open a Form M, the electronic import declaration, through an authorised bank on the Nigeria single window platform. The bank needs the pro forma invoice and, for regulated products, the SONCAP product certificate. Make sure the Form M is approved before the supplier ships." },
+      { p: "Before goods ship, the importer must open a Form M, the import declaration, through an authorised bank. The bank needs the pro forma invoice and, for regulated products, the SONCAP product certificate. Nigeria Customs is moving Form M processing onto its B'Odogwu system. Make sure the Form M is approved before the supplier ships." },
 
       { h2: "SONCAP certification" },
       { p: "SONCAP is the Standards Organisation of Nigeria's conformity programme for regulated products. It works in two stages." },
@@ -254,8 +267,19 @@ export const MARKETS: (Article & { label: string; country: string })[] = [
       { p: "Which route applies depends on your product and how often you ship it. Check the current rules with the [Standards Organisation of Nigeria](https://son.gov.ng) or an accredited certification body." },
       { p: "Food, drugs, cosmetics and medical devices are regulated by NAFDAC, which has its own registration and approval process." },
 
+      { h2: "PAAR and customs clearance" },
+      { p: "The PAAR is Nigeria Customs' assessment of your shipment before it arrives. It's issued on the B'Odogwu system using your Form M, the SONCAP certificate where needed, and the bill of lading. From 4 January 2027 the bill of lading must be sent electronically through the platform before you apply, so ask your supplier and shipping line about this before the goods leave China." },
+      { p: "A licensed customs agent normally handles the clearance. They'll need the Form M, PAAR, commercial invoice, packing list, bill of lading, and the SONCAP certificate or NAFDAC approval where they apply." },
+
       { h2: "Duties and charges" },
-      { p: "Nigeria applies the ECOWAS common external tariff, with duty bands that depend on the product, plus VAT and other levies. Rates for some products are much higher than others, so check your product's tariff code with the [Nigeria Customs Service](https://customs.gov.ng) or a licensed customs agent before you order. Our [landed cost calculator](/tools/landed-cost-calculator) helps you see the full cost." },
+      { p: "Nigeria applies the ECOWAS common external tariff, with duty bands that depend on the product, plus VAT and other levies. These levies change: a 4% charge on the FOB value of imports, for example, has been introduced and then suspended. Check your product's tariff code and the current charges with the [Nigeria Customs Service](https://customs.gov.ng) or a licensed customs agent before you order. Our [landed cost calculator](/tools/landed-cost-calculator) helps you see the full cost." },
+
+      { h2: "Paying Chinese suppliers safely" },
+      { ul: [
+        "Pay only to a bank account in the supplier's company name, never to a personal account you were sent by chat.",
+        "Use a deposit and balance (for example 30% and 70%), with the balance paid after inspection.",
+        "Be careful if bank details change mid-order. Confirm by phone or video call first.",
+      ] },
 
       { h2: "How we help Nigerian buyers" },
       { ol: [
@@ -267,14 +291,20 @@ export const MARKETS: (Article & { label: string; country: string })[] = [
       { p: "Our guide to [what sourcing agents cost and the red flags to watch for](/guides/china-sourcing-agent-cost) explains how to avoid the most common scams." },
     ],
     faqs: [
+      { q: "How do I import goods from China to Nigeria?", a: "Agree the order with a checked supplier, get a SONCAP product certificate if your product is regulated, open a Form M through your bank, inspect and ship the goods, then clear them with a PAAR and a licensed customs agent." },
       { q: "How long does shipping from China to Lagos take?", a: "By sea, usually about 30 to 45 days port to port, sometimes longer with port congestion. By air, about 5 to 10 days." },
+      { q: "What is a PAAR?", a: "The Pre-Arrival Assessment Report, Nigeria Customs' assessment of a shipment before it arrives. It's issued on the B'Odogwu system and is needed for clearance." },
       { q: "Do I need SONCAP for every product?", a: "SONCAP applies to regulated products. Some goods are exempt, and food, drugs and cosmetics go through NAFDAC instead. Check your product's requirements before ordering." },
       { q: "When should I open the Form M?", a: "Before the goods ship. Your bank processes it, and for regulated products you'll need the SONCAP product certificate first." },
     ],
-    related: ["/guides/china-sourcing-agent-cost", "/services/factory-vetting", "/tools/landed-cost-calculator"],
+    related: ["/guides/china-sourcing-agent-cost", "/services/factory-vetting", "/services/shipping-coordination", "/tools/landed-cost-calculator", "/guides/yiwu-market-guide"],
     sources: [
       { name: "Standards Organisation of Nigeria (SONCAP)", url: "https://son.gov.ng/" },
+      { name: "Nigeria Customs Service", url: "https://customs.gov.ng/" },
       { name: "Central Bank of Nigeria (Form M)", url: "https://www.cbn.gov.ng/" },
+      { name: "Federal Ministry of Information: Customs pilots Form M on the B'Odogwu trade portal", url: "https://fmino.gov.ng/nigeria-customs-service-pilots-form-m-process-on-bodogwu-trade-portal/" },
+      { name: "Voice of Nigeria: Electronic bills of lading compulsory for PAAR from 4 January 2027", url: "https://von.gov.ng/?p=677532" },
+      { name: "Federal Ministry of Information: Customs suspends the 4% FOB charge", url: "https://fmino.gov.ng/nigeria-customs-service-engages-stakeholders-suspends-implementation-of-4-fob-charge/" },
     ],
   },
 
